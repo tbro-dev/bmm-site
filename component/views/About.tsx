@@ -1,35 +1,35 @@
 import { FC } from 'react';
-import { Box, Avatar, Container, Typography, Grid, useTheme } from '@mui/material';
+import { Box, Avatar, Container, Typography, Grid } from '@mui/material';
 
 
 const aboutSection = {
   Title: 'About',
   Description:
-    "Busymakingmedia delivers professional video, audio, and crew services for brands, creatives, and digital platforms.",
-  CallToAction: 'Got a project in mind? Reach out and we can help.',
+    "Busymakingmedia brings together application development, software, websites, and audio/video media to make useful digital experiences.",
+  CallToAction: "Have an idea? Let's make something useful.",
 };
 
 const timelineData = [
   {
     date: '2009–2025',
-    title: 'Building Expertise in AV Production',
+    title: 'Experience Across Media & Software',
     description:
-      'Tyler Broussard spent over 15 years leading audiovisual and software development projects. His work included producing hundreds of training products, managing studio operations, and pioneering cost-saving innovations in media delivery.',
-    image: '/img/profile.jpeg',
+      'The experience behind Busymakingmedia spans more than 15 years of audiovisual and software development work: producing hundreds of training products, managing studio operations, and finding cost-effective ways to deliver media. That blend of creative production and technical problem-solving is the foundation of our mission.',
+    image: '/img/backdropshot.jpg',
   },
   {
     date: 'July 2025',
     title: 'Busymakingmedia LLC Founded',
     description:
-      'Tyler officially launched Busymakingmedia LLC to bring his creative and technical expertise to a broader audience. The company was founded to produce high-quality video and audio content all platforms.',
+      'Busymakingmedia was founded to bring that creative and technical experience together—building digital products and pairing them with the audio and video that make them useful, clear, and engaging.',
     image: '/img/bmblogo.svg',
     inverted: true,
   },
   {
     date: '2026 and Beyond',
-    title: 'Expanding Creative Impact',
+    title: 'Making Ideas Useful',
     description:
-      'Busymakingmedia is growing into a full-service media production company, offering branded content, voiceover, sound design, and crew support. The vision is to build a collaborative creative ecosystem that empowers storytelling and drives value across platforms.',
+      'Our mission is to turn ideas into useful digital experiences: applications, software, and websites supported by thoughtful media. We bring these capabilities together to help people communicate, create, and get things done online.',
     image: '/img/up.svg',
   },
 ];
@@ -42,7 +42,10 @@ const About: FC = () => {
         <Box textAlign="center" mb={6}>
           <Typography variant="h4" fontWeight="bold" textTransform="uppercase">
             {aboutSection.Title}
-          </Typography>      
+          </Typography>
+          <Typography color="text.secondary" maxWidth="md" mx="auto" mt={2}>
+            {aboutSection.Description}
+          </Typography>
         </Box>
 
         {timelineData.map((item, index) => (

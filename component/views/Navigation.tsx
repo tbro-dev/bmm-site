@@ -16,7 +16,7 @@ import useMediaQuery from "@mui/material/useMediaQuery";
 import MenuIcon from "@mui/icons-material/Menu";
 import ListItem from '@mui/material/ListItem';
 import ListItemIcon from '@mui/material/ListItemIcon';
-import SlowMotionVideoIcon from '@mui/icons-material/SlowMotionVideo';
+import CodeIcon from '@mui/icons-material/Code';
 import InfoIcon from '@mui/icons-material/Info';
 import ContactPageIcon from '@mui/icons-material/ContactPage';
 import TheatersIcon from '@mui/icons-material/Theaters';
@@ -25,14 +25,14 @@ import Image from 'next/image';
 
 const navigationSection = {
   Title: 'Busy Making Media',
-  Description: 'Audio and video content for digital platforms.',
-  CallToAction: 'Click to learn more!',
+  Description: 'Useful digital experiences and the media to bring them to life.',
+  CallToAction: 'Explore our services',
   Img: '/img/logo.png'
 };
 
 const navItems = [
-  { label: "Services", href: "/#services", icon: <SlowMotionVideoIcon /> },
-  /*{ label: "Portfolio", href: "/#portfolio", icon: <TheatersIcon /> },*/
+  { label: "Services", href: "/#services", icon: <CodeIcon /> },
+  { label: "Portfolio", href: "/#portfolio", icon: <TheatersIcon /> },
   { label: "About", href: "/#about", icon: <InfoIcon /> },
   { label: "Contact", href: "/#contact", icon: <ContactPageIcon /> },
 ];

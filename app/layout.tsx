@@ -12,8 +12,8 @@ const raleway = Raleway({
 });
 
 export const metadata: Metadata = {
-  title: "Busy Making Media",
-  description: "Audio and video content for digital platforms.",
+  title: "Busy Making Media | Digital Experiences & Media",
+  description: "We build useful digital experiences—and the media to bring them to life. Apps, software, websites, audio, and video.",
 };
 
 export default function RootLayout({

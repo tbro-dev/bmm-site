@@ -17,7 +17,7 @@ export default async function HomePage() {
       <Navigation />
       <Header />
       <Services />
-      {/* <Portfolio /> */}
+      <Portfolio />
       <About />
       <Contact url={appConfig.teams} />
       <Footer />

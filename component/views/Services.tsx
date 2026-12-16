@@ -1,33 +1,31 @@
 // Services.tsx
 import { FC } from "react";
 import { Box, Container, Grid, Typography } from "@mui/material";
-import { FaVideo, FaMusic, FaTools } from "react-icons/fa";
+import { FaLaptopCode, FaGlobe, FaPhotoVideo } from "react-icons/fa";
 
 const servicesSection = {
-  Title: 'Services',
-  Description: 'This is a description of our Services',
-  CallToAction: 'Be apart of our story!'
+  Title: 'What we do',
+  Description: 'From early ideas to finished experiences, we bring software, the web, and media together to make useful things.',
 };
-
 
 const serviceItems = [
   {
-    title: "Video Services",
+    title: "Apps & Software",
     description:
-      "We craft high-impact video content designed to engage, inspire, and perform across all platforms. This includes advertisements, social media content (landscape & portrait formats), short films, and vlogs.",
-    icon: <FaVideo />,
+      "We shape and build applications and custom software—from early concepts and prototypes to digital products people can put to work.",
+    icon: <FaLaptopCode />,
   },
   {
-    title: "Audio Services",
+    title: "Websites & Digital Experiences",
     description:
-      "We provide professional audio services from start to finish, including studio-quality voiceover recording, custom music and soundtrack integration, audio editing, mixing and mastering for video and other digital media.",
-    icon: <FaMusic />,
+      "We create websites and web experiences that communicate clearly, work across devices, and connect with the tools and content behind them.",
+    icon: <FaGlobe />,
   },
   {
-    title: "Production Crew Services",
+    title: "Audio & Video Media",
     description:
-      "Our team can operate independently or integrate into your crew, contributing as camera operators, boom pole holders, grips, lighting specialists, and editors to support your complete video and audio production process.",
-    icon: <FaTools />,
+      "We produce audio and video to support digital products, tell stories, and make online experiences more engaging.",
+    icon: <FaPhotoVideo />,
   },
 ];
 
@@ -39,7 +37,10 @@ const Services: FC = () => {
         <Box textAlign="center" mb={8}>
           <Typography variant="h2" component="h2" sx={{ textTransform: "uppercase", fontWeight: "bold", mb: 2 }}>
             {servicesSection.Title}
-          </Typography>      
+          </Typography>
+          <Typography color="text.secondary" maxWidth="md" mx="auto">
+            {servicesSection.Description}
+          </Typography>
         </Box>
 
         <Grid container spacing={6} justifyContent="center">
