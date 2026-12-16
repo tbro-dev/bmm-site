@@ -5,8 +5,8 @@ import { Box, Button, Container, Typography } from "@mui/material";
 
 
 const headerSection = {
-  Title: 'We build useful digital experiences',
-  Description: 'And the media to bring them to life—from apps and software to websites, audio, and video.',
+  Title: 'Busy Making Media',
+    Description: 'We build useful digital experiences.',
   CallToAction: 'Explore our services',
   Img: '/img/stockbay.jpeg'
 };
