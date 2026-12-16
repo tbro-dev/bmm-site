@@ -1,27 +1,50 @@
-# Busymakingmedia.com — Homepage
+# Busymakingmedia.com
 
-Welcome to the official repository for the homepage of Busymakingmedia — a creative production company specializing in audio and video content for digital platforms.
+The Busymakingmedia website introduces a digital studio focused on building useful digital experiences—and the media to bring them to life.
 
-## About Busymakingmedia
-At Busymakingmedia, we help brands, creators, and organizations tell compelling stories through high-quality **video production**, **audio engineering**, and **digital content creation**. Whether you're launching a product, building your brand, or educating your audience, our team delivers media that connects and converts.
+## Company direction
 
-## Website Overview
+Busymakingmedia brings together creative production and technical problem-solving to make digital products and content. Its broad areas of focus are:
 
-This repository contains the source code for the homepage of Busymakingmedia.com, built with modern web technologies to showcase our services, portfolio, and contact options.
+- **Apps and software** — Applications and custom software, from early concepts to useful products.
+- **Websites and digital experiences** — Web experiences designed to communicate clearly and work across devices.
+- **Audio and video media** — Media that supports digital products, tells stories, and engages audiences.
 
-### Features
+The site presents these capabilities and invites visitors to get in touch. The portfolio section is currently a placeholder for future projects; it does not represent completed client work.
 
-- **Responsive Design** — Optimized for all devices and screen sizes.
-- **Modular Components** — Built with reusable React components using Next.js.
-- **Dynamic Contact Form** — Includes validation and sanitization for secure communication.
-- **Service Overview** — Clear breakdown of what we offer and how we help clients succeed.
+## Website features
 
-## 🛠️ Tech Stack
+- Responsive, single-page homepage with navigation, hero, services, portfolio, about, and contact sections.
+- Reusable React components built with the Next.js App Router.
+- Contact form with client-side validation and message sanitization.
+- Contact submissions formatted as an Adaptive Card and sent to a configured Microsoft Power Automate endpoint.
+- Vercel Analytics and Speed Insights.
 
-- **Next.js** — React framework for server-side rendering and static site generation.
-- **TypeScript** — Strongly typed JavaScript for better developer experience.
-- **MUI (Material UI)** — UI component library for fast and accessible design.
-- **Custom Hooks** — For browser detection and form handling.
-- **Form Validation & Sanitization** — Protects against XSS and injection attacks.
+## Tech stack
 
+- Next.js 15 and React 19
+- TypeScript
+- Material UI (MUI) and Emotion
+- DOMPurify for message sanitization
+- Vercel Analytics and Speed Insights
+
+## Getting started
+
+Requirements: Node.js and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the site. To create and run a production build:
+
+```bash
+npm run build
+npm run start
+```
+
+## Contact form configuration
+
+The contact form uses the `TM_HOST` environment variable as its Power Automate endpoint. Set it in a local `.env.local` file before running the site. Keep endpoint URLs and any embedded signatures private; do not commit secrets to source control.
 
