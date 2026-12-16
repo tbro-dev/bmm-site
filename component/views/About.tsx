@@ -15,7 +15,7 @@ const timelineData = [
     title: 'Experience Across Media & Software',
     description:
       'The experience behind Busymakingmedia spans more than 15 years of audiovisual and software development work: producing hundreds of training products, managing studio operations, and finding cost-effective ways to deliver media. That blend of creative production and technical problem-solving is the foundation of our mission.',
-    image: '/img/paperwork.jpg',
+    image: '/img/paperwork.png',
   },
   {
     date: 'July 2025',

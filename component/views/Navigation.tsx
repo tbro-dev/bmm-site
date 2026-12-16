@@ -90,16 +90,15 @@ const Navigation: FC = () => {
 
   return (
     <>
-      <AppBar
-        position="fixed"
-      >
+      <AppBar position="fixed">
         <Container maxWidth="lg">
-          <Toolbar disableGutters sx={{ justifyContent: "space-between" }}>
+          <Toolbar disableGutters sx={{ justifyContent: "space-between", height: 72, minHeight: "72px !important", overflow: "visible" }}>
             <Image
               src={navigationSection.Img}
               alt="Image of the busy making media logo."
-              width={"100"}
-              height={"100"}
+              width={96}
+              height={96}
+              style={{ flexShrink: 0 }}
             />
 
             {isMobile ? (
@@ -123,8 +122,9 @@ const Navigation: FC = () => {
                     component="a"
                     href={item.href}
                     color="white"
-                    sx={{                      
-                      textDecoration: "none",                    
+                    sx={{
+                      fontSize: "1.125rem",
+                      textDecoration: "none",
                     }}
                   >
                     {item.label}
@@ -144,7 +144,7 @@ const Navigation: FC = () => {
           {drawer}
         </Drawer>
       </Box>     
-      <Toolbar />
+      <Toolbar sx={{ minHeight: 72 }} />
     </>
   );
 };

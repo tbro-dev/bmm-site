@@ -5,7 +5,6 @@ import {
   Container,
   Typography,
   Grid,
-  Link,
   IconButton,
 } from "@mui/material";
 import { Facebook, Instagram, LinkedIn, YouTube, } from "@mui/icons-material";
@@ -13,7 +12,7 @@ import { Facebook, Instagram, LinkedIn, YouTube, } from "@mui/icons-material";
 const Footer: FC = () => {
 
   const footerSection = {
-    Title: 'Busy Making Media LLC 2025',
+    Title: 'Busy Making Media LLC',
     Description: 'Audio and video content for digital platforms.',
     Policy: 'Coming soon...',
     UseTerms: 'Coming soon...',
@@ -40,11 +39,11 @@ const Footer: FC = () => {
           </Grid>
 
           {/* Center: Social Icons */}
-          <Grid size={{ xs: 12, md: 4 }} textAlign="center" mb={{ xs: 2, md: 0 }}>            
+                  {/* <Grid size={{ xs: 12, md: 4 }} textAlign="center" mb={{ xs: 2, md: 0 }}>            
             <IconButton onClick={() => openNewWindow(footerSection.Facebook)} aria-label="Facebook" color="inherit">
               <Facebook />
             </IconButton>
-            <IconButton onClick={() => openNewWindow(footerSection.Instagram)} aria-label="LinkedIn" color="inherit">
+            <IconButton onClick={() => openNewWindow(footerSection.Instagram)} aria-label="Instagram" color="inherit">
               <Instagram />
             </IconButton>
             <IconButton onClick={() => openNewWindow(footerSection.LinkedIn)} aria-label="LinkedIn" color="inherit">
@@ -53,7 +52,7 @@ const Footer: FC = () => {
             <IconButton onClick={() => openNewWindow(footerSection.Youtube)} aria-label="YouTube" color="inherit">
               <YouTube />
             </IconButton>
-          </Grid>
+          </Grid> */}
 
           {/* Right: Links */}
           <Grid size={{ xs: 12, md: 4 }} textAlign={{ xs: "center", md: "right" }}>
